@@ -13,6 +13,18 @@ ___<font color=red>👋 I'm actively looking for self-motivated Ph.D., master, a
 
 # Selected Publications
 
+* ___Cauldron: Decision-Faithful Transport Emulation for Pre-Production Regression Testing of Innovations at Hyperscale___ \
+Yixin Shen, Haixuan Tong, __Bo Wang#__, Yutong Xie, Haochen Zhang, Farzad Tashtarian, Xinyi Duan, Minhu Wang, Yixuan Gao, Jing Chen, Mingwei Xu, Jianping Wu \
+_USENIX NSDI 2027_
+
+* ___Rattan: An Extensible and Scalable Modular Internet Path Emulator___ \
+Yixin Shen, Minhu Wang, __Bo Wang#__, Haixuan Tong, Chenghao Li, Yutong Xie, Yixuan Gao, Mingwei Xu, Jianping Wu \
+_ACM SIGOPS ATC 2026_
+
+* ___Triage: Boosting Cross-region Video Conferencing with Proactive FEC on Overlay Network___ \
+Yifan Liu, Tong Zhang, __Bo Wang#__, Kun Qian, Fengyuan Ren \
+_ACM CoNEXT 2026_
+
 * ___Mortise: Auto-tuning Congestion Control to Optimize QoE via Network-Aware Parameter Optimization___ \
 Yixin Shen, Ruihua Chen, __Bo Wang#__, Jing Chen, Haochen Zhang, Minhu Wang, Yan Liu, Mingwei Xu, Zili Meng \
 _USENIX NSDI 2026_
