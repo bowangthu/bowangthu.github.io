@@ -96,9 +96,10 @@ _ACM Multimedia (MM), 2017 (Oral, Acceptance rate 7.5%)_
 * 2019: Shuimu Tsinghua Scholar (清华大学水木学者计划)
 
 # Academic Service
+* Associate Editor, IEEE Transactions on Industrial Informatics (IEEE TII), 2026–present
 * APAN Board of Director
-* Workshop Chair: ACM SIGCOMM N2Women 2023
+* Publicity Chair: ACM APNet 2026
+* Financial Chair: ACM/IEEE IWQoS 2026
+* Workshop Chair: ACM SIGCOMM N2Women 2023, ACM SIGCOMM EMS 2025
 * Publication Chair: IEEE PRDC 2022
-* Session Chair: IEEE IWQoS 2022, APAN 2022
-* TPC Member: ACM MM (2021, 2022, 2023), IEEE IWQoS 2022
-* Reviewer: IEEE INFOCOM 2020, IEEE JSAC, IEEE TMC
+* TPC Member: ACM MM (2021-2026), IEEE IWQoS 2025-2026
